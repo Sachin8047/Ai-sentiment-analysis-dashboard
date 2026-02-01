@@ -1,0 +1,201 @@
+review_id,customer_id,product_id,review_text,rating,review_date
+1,44,10,"Not as described, disappointed",1,2025-07-26 22:52:41.158631
+2,86,8,Terrible customer service,1,2025-08-29 22:52:41.158635
+3,8,3,Delivery was late and packaging was poor,5,2025-07-12 22:52:41.158636
+4,75,2,Worth the money,5,2025-10-27 22:52:41.158638
+5,35,14,Great product and fast delivery,3,2026-01-08 22:52:41.158639
+6,49,5,"Amazing quality, will buy again",4,2025-05-22 22:52:41.158640
+7,35,3,"Excellent experience, highly recommend",5,2025-06-17 22:52:41.158642
+8,79,19,"Excellent experience, highly recommend",4,2026-01-25 22:52:41.158643
+9,14,6,Great product and fast delivery,3,2025-04-19 22:52:41.158644
+10,38,5,"Amazing quality, will buy again",1,2025-07-30 22:52:41.158646
+11,11,13,"Not as described, disappointed",3,2025-10-26 22:52:41.158647
+12,57,19,Great product and fast delivery,5,2026-01-27 22:52:41.158648
+13,11,19,Delivery was late and packaging was poor,5,2025-09-28 22:52:41.158649
+14,76,9,"Amazing quality, will buy again",1,2025-02-10 22:52:41.158651
+15,20,7,"Amazing quality, will buy again",1,2025-04-17 22:52:41.158652
+16,81,15,"Not as described, disappointed",4,2025-11-25 22:52:41.158653
+17,74,12,Terrible customer service,1,2025-04-09 22:52:41.158655
+18,52,13,"Excellent experience, highly recommend",1,2025-11-10 22:52:41.158656
+19,73,5,Delivery was late and packaging was poor,2,2025-10-28 22:52:41.158657
+20,27,14,"Excellent experience, highly recommend",3,2025-10-25 22:52:41.158658
+21,82,12,"Very bad quality, not satisfied",5,2025-11-29 22:52:41.158660
+22,65,20,"Amazing quality, will buy again",3,2025-03-26 22:52:41.158661
+23,34,4,"Amazing quality, will buy again",5,2025-04-03 22:52:41.158662
+24,26,11,Great product and fast delivery,1,2025-11-02 22:52:41.158663
+25,52,17,Delivery was late and packaging was poor,4,2025-10-03 22:52:41.158665
+26,56,12,"Amazing quality, will buy again",1,2025-08-13 22:52:41.158666
+27,91,18,Worth the money,5,2025-08-30 22:52:41.158667
+28,82,7,"Very bad quality, not satisfied",3,2025-04-13 22:52:41.158669
+29,22,5,Delivery was late and packaging was poor,2,2025-02-07 22:52:41.158670
+30,31,13,Terrible customer service,5,2025-05-18 22:52:41.158671
+31,55,14,Worth the money,5,2025-01-30 22:52:41.158672
+32,68,16,Great product and fast delivery,3,2025-12-04 22:52:41.158674
+33,18,12,"Not as described, disappointed",2,2026-01-06 22:52:41.158675
+34,97,3,"Not as described, disappointed",2,2025-09-29 22:52:41.158676
+35,87,9,"Excellent experience, highly recommend",5,2025-08-18 22:52:41.158677
+36,77,6,"Excellent experience, highly recommend",1,2025-07-22 22:52:41.158679
+37,36,12,"Excellent experience, highly recommend",3,2025-06-03 22:52:41.158680
+38,67,10,"Excellent experience, highly recommend",3,2026-01-05 22:52:41.158681
+39,21,15,Great product and fast delivery,4,2025-09-01 22:52:41.158682
+40,74,16,"Amazing quality, will buy again",1,2025-10-19 22:52:41.158684
+41,69,10,Great product and fast delivery,4,2025-10-29 22:52:41.158685
+42,38,6,"Not as described, disappointed",1,2025-11-03 22:52:41.158686
+43,51,14,Terrible customer service,4,2025-11-16 22:52:41.158687
+44,97,4,Worth the money,4,2025-09-28 22:52:41.158688
+45,91,15,Great product and fast delivery,2,2025-12-13 22:52:41.158690
+46,6,13,"Excellent experience, highly recommend",5,2025-06-11 22:52:41.158691
+47,91,12,"Not as described, disappointed",1,2026-01-02 22:52:41.158692
+48,41,12,Terrible customer service,2,2025-01-31 22:52:41.158693
+49,62,15,Delivery was late and packaging was poor,3,2025-07-25 22:52:41.158694
+50,100,3,Worth the money,1,2025-02-20 22:52:41.158696
+51,84,14,Delivery was late and packaging was poor,4,2025-06-09 22:52:41.158697
+52,18,5,Worth the money,4,2025-05-18 22:52:41.158698
+53,39,11,"Excellent experience, highly recommend",1,2025-06-11 22:52:41.158699
+54,65,13,Terrible customer service,1,2025-02-13 22:52:41.158701
+55,36,9,"Amazing quality, will buy again",5,2025-10-20 22:52:41.158702
+56,10,7,"Excellent experience, highly recommend",4,2025-03-28 22:52:41.158703
+57,27,5,"Excellent experience, highly recommend",5,2026-01-05 22:52:41.158704
+58,77,16,Great product and fast delivery,3,2025-04-05 22:52:41.158706
+59,57,10,Great product and fast delivery,2,2025-04-30 22:52:41.158707
+60,63,17,Terrible customer service,4,2026-01-11 22:52:41.158708
+61,74,4,"Excellent experience, highly recommend",5,2025-12-12 22:52:41.158709
+62,40,20,Great product and fast delivery,1,2025-06-10 22:52:41.158711
+63,76,6,Delivery was late and packaging was poor,5,2026-01-10 22:52:41.158712
+64,69,4,"Amazing quality, will buy again",1,2026-01-09 22:52:41.158713
+65,78,7,Worth the money,5,2025-04-11 22:52:41.158714
+66,39,3,Great product and fast delivery,5,2025-12-08 22:52:41.158716
+67,95,14,"Very bad quality, not satisfied",2,2025-11-05 22:52:41.158717
+68,50,6,"Very bad quality, not satisfied",2,2025-06-06 22:52:41.158718
+69,38,15,"Not as described, disappointed",2,2026-01-25 22:52:41.158719
+70,83,5,"Very bad quality, not satisfied",5,2025-11-21 22:52:41.158720
+71,65,4,"Very bad quality, not satisfied",3,2025-09-21 22:52:41.158721
+72,82,11,Worth the money,3,2025-06-15 22:52:41.158723
+73,86,4,"Amazing quality, will buy again",4,2025-12-17 22:52:41.158724
+74,35,1,"Excellent experience, highly recommend",1,2025-08-15 22:52:41.158725
+75,12,20,Great product and fast delivery,3,2025-12-07 22:52:41.158726
+76,92,9,Delivery was late and packaging was poor,5,2025-06-03 22:52:41.158728
+77,38,19,"Not as described, disappointed",5,2025-05-12 22:52:41.158729
+78,68,8,"Very bad quality, not satisfied",4,2026-01-16 22:52:41.158730
+79,41,13,Terrible customer service,1,2025-04-08 22:52:41.158731
+80,9,13,"Excellent experience, highly recommend",5,2025-04-12 22:52:41.158733
+81,16,11,Terrible customer service,5,2025-09-29 22:52:41.158734
+82,73,17,Delivery was late and packaging was poor,2,2025-09-24 22:52:41.158735
+83,21,20,Great product and fast delivery,3,2025-05-30 22:52:41.158736
+84,4,8,Delivery was late and packaging was poor,2,2026-01-06 22:52:41.158737
+85,82,7,"Excellent experience, highly recommend",1,2025-11-06 22:52:41.158739
+86,44,20,Worth the money,1,2026-01-03 22:52:41.158740
+87,42,13,Worth the money,4,2025-09-27 22:52:41.158741
+88,25,15,Great product and fast delivery,3,2025-07-21 22:52:41.158742
+89,84,3,Worth the money,5,2025-08-17 22:52:41.158744
+90,6,2,Worth the money,2,2025-08-24 22:52:41.158745
+91,89,13,"Amazing quality, will buy again",1,2025-03-02 22:52:41.158746
+92,72,6,"Not as described, disappointed",4,2025-07-16 22:52:41.158747
+93,10,3,"Excellent experience, highly recommend",4,2025-06-13 22:52:41.158748
+94,64,10,Worth the money,1,2026-01-24 22:52:41.158750
+95,91,20,Terrible customer service,4,2025-11-15 22:52:41.158751
+96,10,11,"Excellent experience, highly recommend",2,2025-11-23 22:52:41.158752
+97,39,10,Terrible customer service,1,2025-06-15 22:52:41.158754
+98,90,20,Delivery was late and packaging was poor,1,2025-04-06 22:52:41.158755
+99,60,16,"Very bad quality, not satisfied",2,2025-04-28 22:52:41.158756
+100,26,3,Terrible customer service,2,2025-11-26 22:52:41.158757
+101,39,1,"Not as described, disappointed",2,2025-02-14 22:52:41.158758
+102,28,9,"Very bad quality, not satisfied",5,2025-03-26 22:52:41.158760
+103,90,15,Delivery was late and packaging was poor,1,2025-10-21 22:52:41.158761
+104,83,16,"Excellent experience, highly recommend",2,2025-06-03 22:52:41.158762
+105,47,12,Worth the money,1,2025-02-10 22:52:41.158763
+106,42,5,Delivery was late and packaging was poor,1,2025-05-15 22:52:41.158764
+107,1,8,Terrible customer service,3,2025-04-12 22:52:41.158766
+108,67,8,"Amazing quality, will buy again",3,2025-02-26 22:52:41.158767
+109,9,15,"Not as described, disappointed",1,2025-05-15 22:52:41.158768
+110,37,7,"Very bad quality, not satisfied",2,2025-08-22 22:52:41.158770
+111,22,20,"Not as described, disappointed",1,2025-09-04 22:52:41.158771
+112,88,1,Worth the money,3,2025-04-28 22:52:41.158772
+113,40,8,Worth the money,3,2025-03-12 22:52:41.158773
+114,90,12,Delivery was late and packaging was poor,1,2025-04-21 22:52:41.158775
+115,80,20,"Not as described, disappointed",1,2025-05-07 22:52:41.158776
+116,20,13,"Not as described, disappointed",2,2026-01-07 22:52:41.158777
+117,73,17,Great product and fast delivery,4,2025-12-15 22:52:41.158778
+118,12,17,"Not as described, disappointed",1,2025-06-16 22:52:41.158780
+119,73,18,Terrible customer service,3,2025-04-15 22:52:41.158781
+120,76,4,"Not as described, disappointed",3,2025-09-20 22:52:41.158782
+121,63,18,Terrible customer service,5,2025-03-28 22:52:41.158783
+122,36,4,Great product and fast delivery,4,2025-07-14 22:52:41.158785
+123,44,20,"Amazing quality, will buy again",4,2025-08-30 22:52:41.158786
+124,95,11,Great product and fast delivery,3,2025-09-27 22:52:41.158787
+125,34,15,Delivery was late and packaging was poor,1,2025-04-28 22:52:41.158788
+126,67,5,"Excellent experience, highly recommend",1,2026-01-13 22:52:41.158790
+127,12,13,"Amazing quality, will buy again",4,2025-05-28 22:52:41.158791
+128,80,15,Great product and fast delivery,5,2025-06-07 22:52:41.158792
+129,100,5,"Amazing quality, will buy again",3,2025-08-08 22:52:41.158793
+130,72,7,"Amazing quality, will buy again",2,2025-03-19 22:52:41.158795
+131,92,10,Worth the money,4,2025-12-31 22:52:41.158796
+132,76,6,"Amazing quality, will buy again",1,2025-11-28 22:52:41.158797
+133,56,14,"Amazing quality, will buy again",2,2025-03-08 22:52:41.158798
+134,63,20,"Very bad quality, not satisfied",5,2025-11-07 22:52:41.158799
+135,39,18,Worth the money,4,2025-10-26 22:52:41.158801
+136,97,18,"Not as described, disappointed",4,2025-10-31 22:52:41.158802
+137,76,8,Great product and fast delivery,2,2026-01-10 22:52:41.158803
+138,66,14,"Amazing quality, will buy again",3,2025-03-28 22:52:41.158804
+139,36,2,"Not as described, disappointed",1,2025-05-13 22:52:41.158805
+140,69,6,Delivery was late and packaging was poor,4,2025-03-28 22:52:41.158807
+141,93,19,"Very bad quality, not satisfied",1,2025-04-03 22:52:41.158808
+142,7,20,Delivery was late and packaging was poor,4,2025-08-13 22:52:41.158809
+143,90,5,"Not as described, disappointed",5,2025-02-16 22:52:41.158810
+144,40,8,Terrible customer service,5,2025-11-29 22:52:41.158812
+145,33,11,Delivery was late and packaging was poor,1,2025-09-10 22:52:41.158813
+146,20,9,Terrible customer service,3,2025-09-18 22:52:41.158814
+147,25,8,"Amazing quality, will buy again",3,2025-06-03 22:52:41.158815
+148,12,14,Great product and fast delivery,4,2025-04-29 22:52:41.158817
+149,71,15,Great product and fast delivery,5,2025-06-13 22:52:41.158818
+150,27,2,Terrible customer service,2,2025-09-15 22:52:41.158819
+151,18,8,"Amazing quality, will buy again",3,2025-02-03 22:52:41.158821
+152,48,7,Delivery was late and packaging was poor,1,2025-03-11 22:52:41.158822
+153,47,8,Terrible customer service,1,2026-01-14 22:52:41.158823
+154,71,12,Terrible customer service,4,2025-02-21 22:52:41.158824
+155,58,3,Great product and fast delivery,2,2025-04-13 22:52:41.158826
+156,16,15,Worth the money,3,2025-12-15 22:52:41.158827
+157,51,20,"Not as described, disappointed",1,2025-12-28 22:52:41.158828
+158,64,10,Worth the money,2,2025-10-14 22:52:41.158829
+159,98,10,Great product and fast delivery,3,2025-04-26 22:52:41.158831
+160,5,12,Terrible customer service,2,2025-03-24 22:52:41.158832
+161,94,2,Terrible customer service,1,2025-07-31 22:52:41.158833
+162,42,8,Terrible customer service,2,2025-04-06 22:52:41.158835
+163,35,12,"Not as described, disappointed",4,2025-07-22 22:52:41.158836
+164,76,5,"Not as described, disappointed",3,2025-11-05 22:52:41.158837
+165,25,8,Delivery was late and packaging was poor,2,2025-05-13 22:52:41.158838
+166,94,16,"Amazing quality, will buy again",5,2025-08-11 22:52:41.158839
+167,40,11,"Excellent experience, highly recommend",2,2025-05-08 22:52:41.158841
+168,31,10,Terrible customer service,5,2025-12-30 22:52:41.158842
+169,54,15,"Amazing quality, will buy again",2,2025-11-22 22:52:41.158843
+170,66,14,"Amazing quality, will buy again",3,2025-06-12 22:52:41.158844
+171,92,20,Great product and fast delivery,2,2025-05-25 22:52:41.158845
+172,5,13,Delivery was late and packaging was poor,2,2025-09-23 22:52:41.158847
+173,55,2,"Very bad quality, not satisfied",5,2025-03-31 22:52:41.158848
+174,86,14,Delivery was late and packaging was poor,2,2025-12-19 22:52:41.158849
+175,53,16,"Not as described, disappointed",2,2025-12-26 22:52:41.158851
+176,27,13,"Not as described, disappointed",3,2025-06-10 22:52:41.158852
+177,4,7,Worth the money,5,2025-11-03 22:52:41.158853
+178,84,12,Great product and fast delivery,2,2025-03-30 22:52:41.158854
+179,13,5,Worth the money,1,2025-09-10 22:52:41.158855
+180,16,4,Delivery was late and packaging was poor,2,2025-06-22 22:52:41.158857
+181,70,12,Delivery was late and packaging was poor,5,2025-07-14 22:52:41.158858
+182,22,15,"Excellent experience, highly recommend",4,2025-05-17 22:52:41.158859
+183,75,7,Great product and fast delivery,2,2025-10-11 22:52:41.158860
+184,15,8,Delivery was late and packaging was poor,5,2025-04-23 22:52:41.158862
+185,74,10,"Very bad quality, not satisfied",5,2025-10-19 22:52:41.158863
+186,14,20,"Very bad quality, not satisfied",5,2025-06-23 22:52:41.158864
+187,34,19,"Excellent experience, highly recommend",4,2025-04-29 22:52:41.158865
+188,54,13,Great product and fast delivery,5,2025-04-17 22:52:41.158866
+189,12,18,Delivery was late and packaging was poor,2,2025-09-09 22:52:41.158868
+190,76,9,"Not as described, disappointed",3,2025-09-20 22:52:41.158869
+191,25,1,Great product and fast delivery,5,2025-08-14 22:52:41.158870
+192,31,11,"Not as described, disappointed",3,2025-07-18 22:52:41.158871
+193,6,1,Worth the money,4,2025-10-16 22:52:41.158872
+194,78,10,Delivery was late and packaging was poor,3,2025-09-28 22:52:41.158874
+195,30,19,Worth the money,5,2025-11-23 22:52:41.158875
+196,84,11,Great product and fast delivery,3,2025-07-16 22:52:41.158876
+197,66,9,"Not as described, disappointed",2,2025-05-05 22:52:41.158877
+198,13,15,Great product and fast delivery,2,2025-03-07 22:52:41.158878
+199,72,2,"Very bad quality, not satisfied",2,2025-11-07 22:52:41.158880
+200,52,19,Worth the money,4,2025-12-13 22:52:41.158881
